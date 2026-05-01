@@ -1,0 +1,284 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>SupraPack — 588 cross-bundle deduplicated Claude Code skills · $29</title>
+<meta name="description" content="29 community + vendor skill repos, recompiled into one Obsidian vault. 7,221 files re-engineered down to 588 quality 7+/10. Drop-in install.">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta property="og:title" content="SupraPack — 588 deduplicated Claude Code skills as one vault">
+<meta property="og:description" content="29 repos. Cross-bundle deduplicated. Quality scored. Obsidian-native.">
+<meta property="og:image" content="/og.png">
+<meta property="og:type" content="website">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" type="image/x-icon" href="/favicon.ico">
+<link rel="icon" type="image/png" sizes="16x16" href="/favicon-16.png">
+<link rel="icon" type="image/png" sizes="32x32" href="/favicon-32.png">
+<link rel="apple-touch-icon" sizes="180x180" href="/favicon-180.png">
+<meta name="twitter:site" content="@bshelby88">
+<meta property="og:url" content="https://suprapack-landing.vercel.app/">
+<link rel="canonical" href="https://suprapack-landing.vercel.app/">
+<script defer src="/_vercel/insights/script.js"></script>
+<style>
+:root {
+  --bg: #08081a;
+  --bg2: #0f0f24;
+  --line: #1f2438;
+  --text: #ffffff;
+  --muted: #94a3b8;
+  --pink: #ec4899;
+  --violet: #a78bfa;
+  --gold: #facc15;
+  --card: #131830;
+}
+* { box-sizing: border-box; }
+html, body { margin: 0; padding: 0; }
+body {
+  background: var(--bg);
+  color: var(--text);
+  font-family: -apple-system, BlinkMacSystemFont, "Inter", sans-serif;
+  font-size: 16px; line-height: 1.55;
+  -webkit-font-smoothing: antialiased;
+  background-image: linear-gradient(135deg, transparent 49.5%, rgba(167,139,250,0.04) 50%, transparent 50.5%);
+  background-size: 32px 32px;
+}
+.container { max-width: 1080px; margin: 0 auto; padding: 0 24px; }
+.nav { display: flex; justify-content: space-between; align-items: center; padding: 24px 0; border-bottom: 1px solid var(--line); }
+.nav-brand { font-weight: 800; letter-spacing: 0.06em; }
+.nav-brand .accent { color: var(--pink); }
+.nav-link { color: var(--muted); text-decoration: none; font-size: 14px; }
+.hero { padding: 96px 0 48px; text-align: center; }
+.eyebrow {
+  display: inline-block; font-size: 12px; font-weight: 700; letter-spacing: 0.14em;
+  color: var(--pink); border: 1px solid var(--pink); padding: 6px 14px; border-radius: 999px;
+  margin-bottom: 28px; text-transform: uppercase;
+}
+h1 {
+  font-size: clamp(38px, 6.5vw, 84px); margin: 0 0 24px; font-weight: 800;
+  letter-spacing: -0.03em; line-height: 1.04;
+}
+h1 .glow {
+  background: linear-gradient(135deg, var(--violet), var(--pink));
+  -webkit-background-clip: text; background-clip: text; color: transparent;
+}
+.lede { font-size: clamp(17px, 1.6vw, 21px); color: var(--muted); max-width: 720px; margin: 0 auto 36px; }
+.cta-row { display: flex; gap: 12px; justify-content: center; flex-wrap: wrap; }
+.btn {
+  display: inline-flex; align-items: center; gap: 8px;
+  padding: 16px 28px; border-radius: 12px; font-weight: 700; font-size: 16px;
+  text-decoration: none; transition: transform 0.1s, box-shadow 0.2s;
+}
+.btn-primary {
+  background: linear-gradient(135deg, var(--violet), var(--pink));
+  color: white;
+  box-shadow: 0 4px 32px rgba(236,72,153,0.32);
+}
+.btn-primary:hover { transform: translateY(-1px); box-shadow: 0 8px 48px rgba(236,72,153,0.5); }
+.btn-secondary { background: transparent; color: var(--text); border: 1px solid var(--line); }
+.btn-secondary:hover { border-color: var(--muted); }
+.price-note { display: block; margin-top: 12px; font-size: 13px; color: var(--muted); }
+.hero-img { margin: 56px auto 0; max-width: 920px; border-radius: 16px; border: 1px solid var(--line); box-shadow: 0 20px 80px rgba(167,139,250,0.18); }
+.hero-img img { display: block; width: 100%; border-radius: 16px; }
+
+.section { padding: 80px 0; border-top: 1px solid var(--line); }
+.section-eyebrow { font-size: 12px; font-weight: 700; letter-spacing: 0.14em; color: var(--violet); text-transform: uppercase; margin-bottom: 12px; }
+.section h2 { font-size: clamp(28px, 3.5vw, 44px); margin: 0 0 24px; letter-spacing: -0.02em; }
+.section p.sub { color: var(--muted); max-width: 720px; margin: 0 0 48px; font-size: 17px; }
+
+.metrics { display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 16px; margin-top: 32px; }
+.metric { background: var(--card); border: 1px solid var(--line); border-radius: 14px; padding: 24px; }
+.metric-num {
+  font-size: 48px; font-weight: 800; letter-spacing: -0.02em;
+  background: linear-gradient(135deg, var(--violet), var(--pink));
+  -webkit-background-clip: text; background-clip: text; color: transparent;
+  line-height: 1;
+}
+.metric-label { color: var(--muted); font-size: 13px; margin-top: 8px; text-transform: uppercase; letter-spacing: 0.08em; }
+
+.process { display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 16px; margin-top: 32px; }
+.step { background: var(--card); border: 1px solid var(--line); border-radius: 14px; padding: 24px; position: relative; }
+.step-num {
+  position: absolute; top: -16px; left: 16px;
+  background: var(--violet); color: var(--bg); width: 32px; height: 32px;
+  border-radius: 50%; display: grid; place-items: center; font-weight: 800; font-size: 14px;
+}
+.step h3 { margin: 8px 0 8px; font-size: 17px; }
+.step p { color: var(--muted); font-size: 14px; line-height: 1.55; margin: 0; }
+
+.cats { display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 12px; margin-top: 24px; }
+.cat-pill { background: var(--card); border: 1px solid var(--line); border-radius: 10px; padding: 16px; display: flex; justify-content: space-between; align-items: center; }
+.cat-pill .name { font-weight: 600; }
+.cat-pill .count { color: var(--violet); font-weight: 800; font-family: "JetBrains Mono", monospace; }
+
+.install { background: #050614; border: 1px solid var(--line); border-radius: 14px; padding: 24px; font-family: "JetBrains Mono", monospace; font-size: 14px; color: var(--violet); overflow-x: auto; }
+.install .comment { color: var(--muted); }
+
+.faq-item { border-bottom: 1px solid var(--line); padding: 24px 0; }
+.faq-item:last-child { border-bottom: 0; }
+.faq-q { font-weight: 700; margin-bottom: 8px; font-size: 17px; }
+.faq-a { color: var(--muted); font-size: 15px; }
+
+.footer { border-top: 1px solid var(--line); padding: 48px 0 32px; text-align: center; color: var(--muted); font-size: 13px; }
+.footer a { color: var(--muted); text-decoration: underline; }
+
+code { background: var(--card); padding: 2px 8px; border-radius: 4px; font-size: 0.9em; }
+</style>
+</head>
+<body>
+
+<header class="container nav">
+  <div class="nav-brand">SUPRA<span class="accent">PACK</span></div>
+  <a class="nav-link" href="https://github.com/bshelby88/suprapack" target="_blank">github →</a>
+</header>
+
+<section class="hero container">
+  <span class="eyebrow">29 repos · cross-bundle deduplicated · $29 lifetime</span>
+  <h1>The skill bundles<br><span class="glow">never came together.</span></h1>
+  <p class="lede">Until now. SupraPack pulls every major Claude Code skill repo, deduplicates across bundles, scores by quality, and ships them as one Obsidian-native vault. <strong>588 skills. Quality 7+/10. No filler.</strong></p>
+  <div class="cta-row">
+    <a class="btn btn-primary" href="https://github.com/bshelby88/suprapack/releases/download/v1.0/suprapack-v1.0.zip">Get free this week →</a>
+    <a class="btn btn-secondary" href="https://github.com/bshelby88/suprapack" target="_blank">View on GitHub</a>
+  </div>
+  <span class="price-note">Free during launch week · $29 lifetime starting v1.1 · Auto-syncs upstream weekly</span>
+  <div class="hero-img">
+    <img src="/og.png" alt="SupraPack — 588 skills">
+  </div>
+</section>
+
+<section class="section">
+  <div class="container">
+    <div class="section-eyebrow">By the numbers</div>
+    <h2>The pipeline did the work.</h2>
+    <p class="sub">Most "awesome" lists are just bookmark dumps. SupraPack actually re-compiles the ecosystem.</p>
+    <div class="metrics">
+      <div class="metric"><div class="metric-num">29</div><div class="metric-label">repos pulled</div></div>
+      <div class="metric"><div class="metric-num">7,221</div><div class="metric-label">SKILL.md files scanned</div></div>
+      <div class="metric"><div class="metric-num">4,522</div><div class="metric-label">duplicates collapsed</div></div>
+      <div class="metric"><div class="metric-num">588</div><div class="metric-label">skills shipped (q7+/10)</div></div>
+    </div>
+  </div>
+</section>
+
+<section class="section">
+  <div class="container">
+    <div class="section-eyebrow">How it works</div>
+    <h2>5-stage automated pipeline.</h2>
+    <p class="sub">Same engine runs weekly to keep the pack current. v1.1 adds a sync diff.</p>
+    <div class="process">
+      <div class="step"><div class="step-num">1</div><h3>Aggregate</h3><p>Clone 29 community + vendor skill repos. Anthropic Cookbooks, Vercel Labs, Composio, Antigravity, Caveman, NemoClaw, more.</p></div>
+      <div class="step"><div class="step-num">2</div><h3>Normalize</h3><p>Parse every SKILL.md frontmatter into a structured record. Compute content hash for dedup.</p></div>
+      <div class="step"><div class="step-num">3</div><h3>Dedup</h3><p>Same skill in 5 bundles → keep best variant. 4,522 dropped duplicates. 34 name-collision splits preserved.</p></div>
+      <div class="step"><div class="step-num">4</div><h3>Score</h3><p>5-factor rubric: frontmatter completeness, body substance, code examples, structured headings, semantic richness.</p></div>
+      <div class="step"><div class="step-num">5</div><h3>Package</h3><p>Cap per-category. Generate Obsidian vault with MOC + Dataview tables + tags. Drop-in ready.</p></div>
+    </div>
+  </div>
+</section>
+
+<section class="section">
+  <div class="container">
+    <div class="section-eyebrow">Coverage</div>
+    <h2>Balanced across what matters.</h2>
+    <p class="sub">Per-category caps prevent any one bundle from dominating. You get breadth + depth.</p>
+    <div class="cats">
+      <div class="cat-pill"><span class="name">⚡ Automation</span><span class="count">222</span></div>
+      <div class="cat-pill"><span class="name">🛠 Dev</span><span class="count">152</span></div>
+      <div class="cat-pill"><span class="name">📈 Marketing</span><span class="count">81</span></div>
+      <div class="cat-pill"><span class="name">🎨 Design</span><span class="count">40</span></div>
+      <div class="cat-pill"><span class="name">🤖 AI Agents</span><span class="count">30</span></div>
+      <div class="cat-pill"><span class="name">💰 Finance</span><span class="count">29</span></div>
+      <div class="cat-pill"><span class="name">📊 Data</span><span class="count">20</span></div>
+      <div class="cat-pill"><span class="name">📦 Misc</span><span class="count">14</span></div>
+    </div>
+  </div>
+</section>
+
+<section class="section">
+  <div class="container">
+    <div class="section-eyebrow">Install</div>
+    <h2>Drop in. Done.</h2>
+    <div class="install">
+<span class="comment"># 1. Unzip</span><br>
+unzip suprapack-v1.0.zip<br>
+<br>
+<span class="comment"># 2. Open in Obsidian as a vault — or symlink categories into Claude Code skills dir</span><br>
+ln -s "$(pwd)/02-Dev" ~/.claude/skills/_suprapack-dev<br>
+ln -s "$(pwd)/00-AI-Agents" ~/.claude/skills/_suprapack-agents<br>
+<br>
+<span class="comment"># 3. Search the vault by intent (Cmd+Shift+F or Dataview INDEX.md)</span>
+    </div>
+  </div>
+</section>
+
+<section class="section">
+  <div class="container">
+    <div class="section-eyebrow">Why pay (later)</div>
+    <h2>Aggregation isn't curation.</h2>
+    <p class="sub">You can clone 29 repos yourself. You'll get 5,500+ files, no dedup, no quality bar, no organization. SupraPack ships the pipeline output.</p>
+    <div class="process">
+      <div class="step"><div class="step-num">A</div><h3>Time saved</h3><p>The pipeline took ~3 hours to engineer. Running it on your own would take a weekend. Plus you wouldn't keep it current.</p></div>
+      <div class="step"><div class="step-num">B</div><h3>Token savings</h3><p>Compressed bodies. Stripped boilerplate. Smaller skill files = lower context cost in every Claude Code session.</p></div>
+      <div class="step"><div class="step-num">C</div><h3>Stays fresh</h3><p>Weekly auto-sync against upstream. New skills land in your vault as patches. No re-bundling effort.</p></div>
+    </div>
+  </div>
+</section>
+
+<section class="section">
+  <div class="container">
+    <div class="section-eyebrow">FAQ</div>
+    <h2>Common questions.</h2>
+    <div class="faq-item"><div class="faq-q">Where do the skills come from?</div><div class="faq-a">29 community + vendor repos: Anthropic Cookbooks, Vercel Labs agent-skills, Composio's awesome-claude-skills (864 in 1), sickn33's antigravity-awesome-skills (1,441 in 1), Caveman, NemoClaw, claude-mem, claude-task-master, Google Workspace CLI, picoclaw, ui-ux-pro-max-skill, claw-cash, AntigravityManager, plus more. Each skill credits its upstream source in frontmatter.</div></div>
+    <div class="faq-item"><div class="faq-q">Why not just clone the upstream repos myself?</div><div class="faq-a">You'd get 5,500+ SKILL.md files with massive duplication, no quality bar, and no consistent structure. SupraPack collapses 4,522 duplicates and rejects skills below quality 7/10. The pipeline is reproducible — see the engine source on GitHub.</div></div>
+    <div class="faq-item"><div class="faq-q">How is "quality" scored?</div><div class="faq-a">5-factor rubric (0-10): frontmatter completeness, body substance (length tiers), code examples (block count), structured headings, semantic richness. Skills below 7 are excluded.</div></div>
+    <div class="faq-item"><div class="faq-q">Why launch free?</div><div class="faq-a">Audience first. v1.0 ships free this week. v1.1 ($29 lifetime) adds: 200+ more skills from semantic dedup pass, weekly auto-sync infrastructure, premium curation tiers. Subscribers get early access + lifetime $29 lock-in.</div></div>
+    <div class="faq-item"><div class="faq-q">Licensing?</div><div class="faq-a">Each skill retains its upstream license (MIT/Apache/etc). SupraPack curation/dedup is © 2026 Bryant Shelby. Personal use, single vault. Don't redistribute the bundle.</div></div>
+  </div>
+</section>
+
+<section class="section" style="text-align: center;">
+  <div class="container">
+    <h2>Get v1.1 first.</h2>
+    <p class="sub" style="margin: 0 auto 24px;">Subscribe and get v1.1 with 200+ more skills + weekly sync infrastructure. Lifetime $29 lock-in.</p>
+    <form id="subscribe-form" style="display: flex; gap: 8px; max-width: 480px; margin: 0 auto 32px; flex-wrap: wrap; justify-content: center;">
+      <input id="email-input" type="email" required placeholder="you@example.com" autocomplete="email" style="flex: 1; min-width: 240px; padding: 14px 18px; border-radius: 10px; border: 1px solid var(--line); background: var(--card); color: var(--text); font-size: 15px; outline: none;">
+      <button type="submit" class="btn btn-primary" style="padding: 14px 24px;">Notify me →</button>
+    </form>
+    <p id="form-status" style="min-height: 24px; font-size: 14px; color: var(--muted); margin: 0 0 32px;"></p>
+    <div style="border-top: 1px solid var(--line); padding-top: 32px; margin-top: 16px;">
+      <p class="sub" style="margin: 0 auto 16px;">Or grab v1.0 free now:</p>
+      <a class="btn btn-secondary" href="https://github.com/bshelby88/suprapack/releases/download/v1.0/suprapack-v1.0.zip">Download v1.0 free →</a>
+    </div>
+<script>
+(function(){
+  var form = document.getElementById('subscribe-form');
+  var status = document.getElementById('form-status');
+  var input = document.getElementById('email-input');
+  if (!form) return;
+  form.addEventListener('submit', async function(e) {
+    e.preventDefault();
+    var email = (input.value || '').trim();
+    if (!email) return;
+    status.textContent = 'Sending…';
+    status.style.color = '#94a3b8';
+    try {
+      var r = await fetch('/api/subscribe', {
+        method: 'POST',
+        headers: {'Content-Type': 'application/json'},
+        body: JSON.stringify({ email: email, source: 'suprapack-landing' })
+      });
+      var data = await r.json();
+      if (r.ok) { status.textContent = '✓ ' + (data.message || "You're on the list"); status.style.color = '#a78bfa'; input.value = ''; }
+      else { status.textContent = '✗ ' + (data.error || 'Something went wrong'); status.style.color = '#ff6b6b'; }
+    } catch (err) { status.textContent = '✗ Network error'; status.style.color = '#ff6b6b'; }
+  });
+})();
+</script>
+  </div>
+</section>
+
+<footer class="footer">
+  <div class="container">
+    Built on Claude Code. © 2026 Bryant Shelby. <a href="mailto:jadedfocus@gmail.com">jadedfocus@gmail.com</a> · <a href="https://power-pack-landing.vercel.app">Power Pack</a> · <a href="https://vault-pro-landing.vercel.app">Vault Pro</a>
+  </div>
+</footer>
+
+</body>
+</html>
