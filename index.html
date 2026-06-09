@@ -127,18 +127,18 @@ code { background: var(--card); padding: 2px 8px; border-radius: 4px; font-size:
 
 <header class="container nav">
   <div class="nav-brand">SUPRA<span class="accent">PACK</span></div>
-  <a class="nav-link" href="https://github.com/bshelby88/suprapack" target="_blank">github →</a>
+  <a class="nav-link" href="#sample">try free →</a>
 </header>
 
 <section class="hero container">
-  <span class="eyebrow">29 repos · cross-bundle deduplicated · $29 lifetime</span>
+  <span class="eyebrow">29 repos · cross-bundle deduplicated · waitlist open</span>
   <h1>The skill bundles<br><span class="glow">never came together.</span></h1>
   <p class="lede">Until now. SupraPack pulls every major Claude Code skill repo, deduplicates across bundles, scores by quality, and ships them as one Obsidian-native vault. <strong>588 skills. Quality 7+/10. No filler.</strong></p>
   <div class="cta-row">
-    <a class="btn btn-primary" href="https://github.com/bshelby88/suprapack/releases/download/v1.0/suprapack-v1.0.zip">Get free this week →</a>
-    <a class="btn btn-secondary" href="https://github.com/bshelby88/suprapack" target="_blank">View on GitHub</a>
+    <a class="btn btn-primary" href="#subscribe-form" id="buy-btn">Join the Waitlist →</a>
+    <a class="btn btn-secondary" href="#sample">Try free →</a>
   </div>
-  <span class="price-note">Free during launch week · $29 lifetime starting v1.1 · Auto-syncs upstream weekly</span>
+  <span class="price-note">All 588 skills · waitlist priority locked in</span>
   <div class="hero-img">
     <img src="/og.png" alt="SupraPack — 588 skills">
   </div>
@@ -228,23 +228,27 @@ ln -s "$(pwd)/00-AI-Agents" ~/.claude/skills/_suprapack-agents<br>
     <div class="faq-item"><div class="faq-q">Where do the skills come from?</div><div class="faq-a">29 community + vendor repos: Anthropic Cookbooks, Vercel Labs agent-skills, Composio's awesome-claude-skills (864 in 1), sickn33's antigravity-awesome-skills (1,441 in 1), Caveman, NemoClaw, claude-mem, claude-task-master, Google Workspace CLI, picoclaw, ui-ux-pro-max-skill, claw-cash, AntigravityManager, plus more. Each skill credits its upstream source in frontmatter.</div></div>
     <div class="faq-item"><div class="faq-q">Why not just clone the upstream repos myself?</div><div class="faq-a">You'd get 5,500+ SKILL.md files with massive duplication, no quality bar, and no consistent structure. SupraPack collapses 4,522 duplicates and rejects skills below quality 7/10. The pipeline is reproducible — see the engine source on GitHub.</div></div>
     <div class="faq-item"><div class="faq-q">How is "quality" scored?</div><div class="faq-a">5-factor rubric (0-10): frontmatter completeness, body substance (length tiers), code examples (block count), structured headings, semantic richness. Skills below 7 are excluded.</div></div>
-    <div class="faq-item"><div class="faq-q">Why launch free?</div><div class="faq-a">Audience first. v1.0 ships free this week. v1.1 ($29 lifetime) adds: 200+ more skills from semantic dedup pass, weekly auto-sync infrastructure, premium curation tiers. Subscribers get early access + lifetime $29 lock-in.</div></div>
+    <div class="faq-item"><div class="faq-q">What do I get for $29?</div><div class="faq-a">All 588 quality-scored skills today, as one Obsidian-native vault with MOC + Dataview index. One-time payment, lifetime access, free weekly upstream-sync updates.</div></div>
+    <div class="faq-item"><div class="faq-q">Can I try before I buy?</div><div class="faq-a">Yes — grab the free sample below: ~15 skills across Dev, Automation, and Marketing from the full vault. If it earns a place in your workflow, unlock all 588 for $29.</div></div>
     <div class="faq-item"><div class="faq-q">Licensing?</div><div class="faq-a">Each skill retains its upstream license (MIT/Apache/etc). SupraPack curation/dedup is © 2026 Bryant Shelby. Personal use, single vault. Don't redistribute the bundle.</div></div>
   </div>
 </section>
 
-<section class="section" style="text-align: center;">
+<section class="section" id="sample" style="text-align: center;">
   <div class="container">
-    <h2>Get v1.1 first.</h2>
-    <p class="sub" style="margin: 0 auto 24px;">Subscribe and get v1.1 with 200+ more skills + weekly sync infrastructure. Lifetime $29 lock-in.</p>
-    <form id="subscribe-form" style="display: flex; gap: 8px; max-width: 480px; margin: 0 auto 32px; flex-wrap: wrap; justify-content: center;">
-      <input id="email-input" type="email" required placeholder="you@example.com" autocomplete="email" style="flex: 1; min-width: 240px; padding: 14px 18px; border-radius: 10px; border: 1px solid var(--line); background: var(--card); color: var(--text); font-size: 15px; outline: none;">
-      <button type="submit" class="btn btn-primary" style="padding: 14px 24px;">Notify me →</button>
-    </form>
-    <p id="form-status" style="min-height: 24px; font-size: 14px; color: var(--muted); margin: 0 0 32px;"></p>
+    <h2>Try 15 skills free.</h2>
+    <p class="sub" style="margin: 0 auto 24px;">Grab a free teaser — ~15 skills across Dev, Automation, and Marketing from the 588-skill vault. Run them in your own setup. When they prove out, unlock the full vault for $29.</p>
+    <div class="cta-row" style="margin-bottom: 32px;">
+      <a class="btn btn-primary" href="#subscribe-form">Join the Waitlist →</a>
+      <a class="btn btn-secondary" href="https://github.com/bshelby88/suprapack/releases/download/sample/suprapack-sample.zip">Download free sample →</a>
+    </div>
     <div style="border-top: 1px solid var(--line); padding-top: 32px; margin-top: 16px;">
-      <p class="sub" style="margin: 0 auto 16px;">Or grab v1.0 free now:</p>
-      <a class="btn btn-secondary" href="https://github.com/bshelby88/suprapack/releases/download/v1.0/suprapack-v1.0.zip">Download v1.0 free →</a>
+      <p class="sub" style="margin: 0 auto 16px;">Want a heads-up when the vault syncs new skills? Drop your email:</p>
+    <form id="subscribe-form" style="display: flex; gap: 8px; max-width: 480px; margin: 0 auto 16px; flex-wrap: wrap; justify-content: center;">
+      <input id="email-input" type="email" required placeholder="you@example.com" autocomplete="email" style="flex: 1; min-width: 240px; padding: 14px 18px; border-radius: 10px; border: 1px solid var(--line); background: var(--card); color: var(--text); font-size: 15px; outline: none;">
+      <button type="submit" class="btn btn-secondary" style="padding: 14px 24px;">Notify me →</button>
+    </form>
+    <p id="form-status" style="min-height: 24px; font-size: 14px; color: var(--muted); margin: 0;"></p>
     </div>
 <script>
 (function(){
